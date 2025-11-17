@@ -1,0 +1,19 @@
+//export default 'Hello modules'
+/*export default () => {
+    console.log('Hello modules')
+}
+
+export default {
+    hello: 'modules'
+} 
+    
+const oneThing = {
+    hello: 'modules'
+}
+
+const anotherThing = () =>
+{
+    console.log('Hi!)
+}
+export { oneThing, anotherThing }
+*/
